@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 node_modules
 .env
 
 /src/generated/prisma
+=======
+node_modules
+
+/src/generated/prisma
+config.bat
+>>>>>>> 0fac09c8bbaa0ae981af3148f8ad68356a7f5d4c
